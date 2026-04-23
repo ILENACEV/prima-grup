@@ -11,14 +11,12 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-5 space-y-8">
             <Link href="/" className="flex items-center gap-4 group">
-              <div className="w-12 h-12 bg-primary-600 rounded-2xl flex items-center justify-center shadow-lg shadow-primary-600/20 group-hover:bg-primary-700 transition-all duration-500">
-                <svg
-                  className="w-7 h-7 text-white"
-                  viewBox="0 0 24 24"
-                  fill="currentColor"
-                >
-                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
-                </svg>
+              <div className="relative w-12 h-12 flex-shrink-0 overflow-hidden rounded-xl transition-all duration-500 group-hover:scale-110">
+                <img 
+                  src="/logo.png" 
+                  alt="Прима Груп Лого" 
+                  className="w-full h-full object-cover brightness-110"
+                />
               </div>
               <div className="flex flex-col">
                 <div
@@ -133,7 +131,26 @@ export default function Footer() {
 
             {/* Newsletter/CTA */}
             <div className="space-y-6">
-              <h3 className="text-white font-black text-lg uppercase tracking-wider">Работно време</h3>
+              <h3 className="text-white font-black text-lg uppercase tracking-wider">Информации</h3>
+              <ul className="space-y-4">
+                <li>
+                  <Link href="/za-nas" className="text-primary-300/60 hover:text-white transition-all text-sm font-bold">
+                    За нас
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/uslugi" className="text-primary-300/60 hover:text-white transition-all text-sm font-bold">
+                    Услуги
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/faq" className="text-primary-300/60 hover:text-white transition-all text-sm font-bold">
+                    Често прашања
+                  </Link>
+                </li>
+              </ul>
+              
+              <h3 className="text-white font-black text-lg uppercase tracking-wider mt-8">Работно време</h3>
               <div className="space-y-4 text-sm font-bold text-primary-300/60">
                 <div className="flex justify-between items-center py-2 border-b border-white/5">
                   <span>Пон - Пет</span>

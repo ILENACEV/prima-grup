@@ -51,16 +51,13 @@ export default function Header() {
       {/* Main nav */}
       <div className="container-main">
         <div className="flex items-center justify-between">
-          {/* Logo */}
-          <Link href="/" className="flex items-center gap-4 group">
-            <div className="w-12 h-12 bg-primary-600 rounded-2xl flex items-center justify-center shadow-lg shadow-primary-600/20 group-hover:bg-primary-700 transition-all duration-500 group-hover:rotate-6">
-              <svg
-                className="w-7 h-7 text-white"
-                viewBox="0 0 24 24"
-                fill="currentColor"
-              >
-                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
-              </svg>
+          <Link href="/" className="flex items-center gap-3 group">
+            <div className="relative w-12 h-12 flex-shrink-0 overflow-hidden rounded-xl transition-all duration-500 group-hover:scale-110 group-hover:rotate-3">
+              <img 
+                src="/logo.png" 
+                alt="Прима Груп Лого" 
+                className="w-full h-full object-cover"
+              />
             </div>
             <div className="flex flex-col">
               <div

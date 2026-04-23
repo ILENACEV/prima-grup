@@ -124,7 +124,7 @@ export default function ProductPage({ params }: Props) {
                   {product.name}
                 </h1>
                 
-                <p className="text-gray-500 text-xl leading-relaxed max-w-xl">{product.description}</p>
+                <p className="text-gray-500 text-xl leading-relaxed max-w-xl">{product.shortDesc}</p>
               </div>
 
               {/* Technical Specs Card */}
@@ -206,6 +206,20 @@ export default function ProductPage({ params }: Props) {
                   <span className="text-xs font-bold text-gray-500 uppercase tracking-wider">Брза испорака</span>
                 </div>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Detailed Product Description */}
+      <section className="py-16 bg-white border-t border-gray-100">
+        <div className="container-main max-w-4xl">
+          <div className="prose prose-lg max-w-none">
+            <h2 className="text-2xl font-black text-gray-900 mb-6">За производот</h2>
+            <div className="text-gray-600 leading-relaxed space-y-4">
+              {product.description.split('. ').filter(s => s.trim()).map((sentence, i) => (
+                <p key={i}>{sentence}.</p>
+              ))}
             </div>
           </div>
         </div>

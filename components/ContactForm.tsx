@@ -36,6 +36,16 @@ export default function ContactForm({ preselectedProduct, preselectedQty }: Prop
       });
       if (res.ok) {
         setStatus("success");
+
+        // GA4 conversion tracking
+        if (typeof window !== "undefined" && "gtag" in window) {
+          // @ts-ignore
+          window.gtag("event", "generate_lead", {
+            event_category: "form",
+            event_label: form.product || "general",
+          });
+        }
+
         setForm({
           name: "",
           phone: "",

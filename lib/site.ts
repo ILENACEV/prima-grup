@@ -6,6 +6,7 @@ export const siteConfig = {
   shortDescription:
     "Агро суровини, мрежи за балирање, везива, вреќи и семенска роба.",
   url: "https://primagrupsvetinikole.mk",
+  email: "prima@primagrupsvetinikole.mk",
   phoneDisplay: "+389 76 303 050",
   phoneRaw: "+38976303050",
   whatsappUrl: "https://wa.me/38976303050",
